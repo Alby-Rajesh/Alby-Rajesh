@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/alby-rajesh-187721202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/alby-rajesh-187720201"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:albyrajeshwork@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Kerala,_India-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kerala, India"/>
 <img src="https://img.shields.io/badge/Open_to_opportunities-2EA44F?style=for-the-badge" alt="Open to opportunities"/>
@@ -167,7 +167,7 @@ An **agent for GitHub repositories**. Searches code, reads files and commit hist
 
 **Open to AI/ML, GenAI and backend engineering roles, in India or abroad.**
 <br/>
-<a href="mailto:albyrajeshwork@gmail.com">albyrajeshwork@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/alby-rajesh-187721202">LinkedIn</a>
+<a href="mailto:albyrajeshwork@gmail.com">albyrajeshwork@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/alby-rajesh-187720201">LinkedIn</a>
 
 
 </div>
